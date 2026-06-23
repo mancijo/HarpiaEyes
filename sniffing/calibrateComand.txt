@@ -1,0 +1,415 @@
+No.     Time           Source                Destination           Protocol Length Info
+      1 0.000000       10.215.173.1          192.168.0.1           TCP      60     56558 → 554 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517549309 TSecr=0 WS=512
+
+Frame 1: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 56558, Dst Port: 554, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      2 0.008268       192.168.0.1           10.215.173.1          TCP      40     554 → 56558 [RST, ACK] Seq=1 Ack=3357876723 Win=127 Len=0
+
+Frame 2: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 554, Dst Port: 56558, Seq: 1, Ack: 3357876723, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      3 0.013393       10.215.173.1          192.168.0.1           TCP      60     38932 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517549309 TSecr=0 WS=512
+
+Frame 3: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 38932, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      4 0.021836       192.168.0.1           10.215.173.1          TCP      40     7060 → 38932 [RST, ACK] Seq=1 Ack=3420827114 Win=127 Len=0
+
+Frame 4: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 38932, Seq: 1, Ack: 3420827114, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      5 0.023247       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 56558 → 554 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517549330 TSecr=0 WS=512
+
+Frame 5: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 56558, Dst Port: 554, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      6 0.032505       192.168.0.1           10.215.173.1          TCP      40     554 → 56558 [RST, ACK] Seq=1 Ack=3357876723 Win=127 Len=0
+
+Frame 6: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 554, Dst Port: 56558, Seq: 1, Ack: 3357876723, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      7 0.034082       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 38932 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517549342 TSecr=0 WS=512
+
+Frame 7: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 38932, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      8 0.046550       192.168.0.1           10.215.173.1          TCP      40     7060 → 38932 [RST, ACK] Seq=1 Ack=3420827114 Win=127 Len=0
+
+Frame 8: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 38932, Seq: 1, Ack: 3420827114, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+      9 1.202048       10.215.173.1          192.168.0.1           TCP      60     38934 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517550511 TSecr=0 WS=512
+
+Frame 9: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 38934, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     10 1.203179       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 38934 [RST, ACK] Seq=1 Ack=1798245173 Win=127 Len=0
+
+Frame 10: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 38934, Seq: 1, Ack: 1798245173, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     11 1.211173       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 38934 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517550522 TSecr=0 WS=512
+
+Frame 11: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 38934, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     12 1.212980       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 38934 [RST, ACK] Seq=1 Ack=1798245173 Win=127 Len=0
+
+Frame 12: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 38934, Seq: 1, Ack: 1798245173, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     13 2.026575       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 56558 → 554 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517551338 TSecr=0 WS=512
+
+Frame 13: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 56558, Dst Port: 554, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     14 2.027442       192.168.0.1           10.215.173.1          TCP      40     554 → 56558 [RST, ACK] Seq=1 Ack=3357876723 Win=127 Len=0
+
+Frame 14: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 554, Dst Port: 56558, Seq: 1, Ack: 3357876723, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     15 2.402281       10.215.173.1          192.168.0.1           TCP      60     45684 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517551713 TSecr=0 WS=512
+
+Frame 15: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45684, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     16 2.403213       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45684 [RST, ACK] Seq=1 Ack=1626559860 Win=127 Len=0
+
+Frame 16: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45684, Seq: 1, Ack: 1626559860, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     17 2.410644       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45684 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517551722 TSecr=0 WS=512
+
+Frame 17: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45684, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     18 2.411645       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45684 [RST, ACK] Seq=1 Ack=1626559860 Win=127 Len=0
+
+Frame 18: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45684, Seq: 1, Ack: 1626559860, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     19 3.603943       10.215.173.1          192.168.0.1           TCP      60     45700 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517552914 TSecr=0 WS=512
+
+Frame 19: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45700, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     20 3.604935       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45700 [RST, ACK] Seq=1 Ack=1173301906 Win=127 Len=0
+
+Frame 20: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45700, Seq: 1, Ack: 1173301906, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     21 3.610502       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45700 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517552922 TSecr=0 WS=512
+
+Frame 21: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45700, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     22 3.611536       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45700 [RST, ACK] Seq=1 Ack=1173301906 Win=127 Len=0
+
+Frame 22: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45700, Seq: 1, Ack: 1173301906, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     23 4.805142       10.215.173.1          192.168.0.1           TCP      60     45706 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517554116 TSecr=0 WS=512
+
+Frame 23: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45706, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     24 4.806165       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45706 [RST, ACK] Seq=1 Ack=562404622 Win=127 Len=0
+
+Frame 24: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45706, Seq: 1, Ack: 562404622, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     25 4.814552       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45706 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517554126 TSecr=0 WS=512
+
+Frame 25: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45706, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     26 4.815653       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45706 [RST, ACK] Seq=1 Ack=562404622 Win=127 Len=0
+
+Frame 26: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45706, Seq: 1, Ack: 562404622, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     27 6.007237       10.215.173.1          192.168.0.1           TCP      60     45722 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517555318 TSecr=0 WS=512
+
+Frame 27: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45722, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     28 6.008203       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45722 [RST, ACK] Seq=1 Ack=1205885182 Win=127 Len=0
+
+Frame 28: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45722, Seq: 1, Ack: 1205885182, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     29 6.014611       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45722 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517555326 TSecr=0 WS=512
+
+Frame 29: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45722, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     30 6.015573       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45722 [RST, ACK] Seq=1 Ack=1205885182 Win=127 Len=0
+
+Frame 30: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45722, Seq: 1, Ack: 1205885182, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     31 6.250901       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 56558 → 554 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517555562 TSecr=0 WS=512
+
+Frame 31: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 56558, Dst Port: 554, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     32 6.251757       192.168.0.1           10.215.173.1          TCP      40     554 → 56558 [RST, ACK] Seq=1 Ack=3357876723 Win=127 Len=0
+
+Frame 32: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 554, Dst Port: 56558, Seq: 1, Ack: 3357876723, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     33 7.217278       10.215.173.1          192.168.0.1           TCP      60     45730 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517556521 TSecr=0 WS=512
+
+Frame 33: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45730, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     34 7.223602       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45730 [RST, ACK] Seq=1 Ack=1236013943 Win=127 Len=0
+
+Frame 34: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45730, Seq: 1, Ack: 1236013943, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     35 7.233625       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45730 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517556542 TSecr=0 WS=512
+
+Frame 35: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45730, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     36 7.240357       192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45730 [RST, ACK] Seq=1 Ack=1236013943 Win=127 Len=0
+
+Frame 36: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45730, Seq: 1, Ack: 1236013943, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     37 8.426832       10.215.173.1          192.168.0.1           TCP      60     45732 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517557729 TSecr=0 WS=512
+
+Frame 37: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45732, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     38 8.430319       192.168.0.1           10.215.173.1          TCP      40     7060 → 45732 [RST, ACK] Seq=1 Ack=3973307055 Win=127 Len=0
+
+Frame 38: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45732, Seq: 1, Ack: 3973307055, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     39 8.441501       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45732 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517557750 TSecr=0 WS=512
+
+Frame 39: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45732, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     40 8.442413       192.168.0.1           10.215.173.1          TCP      40     7060 → 45732 [RST, ACK] Seq=1 Ack=3973307055 Win=127 Len=0
+
+Frame 40: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45732, Seq: 1, Ack: 3973307055, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     41 9.620625       10.215.173.1          192.168.0.1           TCP      60     45736 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517558931 TSecr=0 WS=512
+
+Frame 41: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45736, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     42 9.621431       192.168.0.1           10.215.173.1          TCP      40     7060 → 45736 [RST, ACK] Seq=1 Ack=2707330135 Win=127 Len=0
+
+Frame 42: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45736, Seq: 1, Ack: 2707330135, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     43 9.636083       10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45736 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517558942 TSecr=0 WS=512
+
+Frame 43: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45736, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     44 9.637029       192.168.0.1           10.215.173.1          TCP      40     7060 → 45736 [RST, ACK] Seq=1 Ack=2707330135 Win=127 Len=0
+
+Frame 44: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45736, Seq: 1, Ack: 2707330135, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     45 10.828845      10.215.173.1          192.168.0.1           TCP      60     45738 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517560136 TSecr=0 WS=512
+
+Frame 45: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45738, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     46 10.830296      192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45738 [RST, ACK] Seq=1 Ack=1471941642 Win=127 Len=0
+
+Frame 46: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45738, Seq: 1, Ack: 1471941642, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     47 10.838542      10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45738 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517560150 TSecr=0 WS=512
+
+Frame 47: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45738, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     48 10.839356      192.168.0.1           10.215.173.1          TCP      40     [TCP ACKed unseen segment] 7060 → 45738 [RST, ACK] Seq=1 Ack=1471941642 Win=127 Len=0
+
+Frame 48: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45738, Seq: 1, Ack: 1471941642, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     49 12.028618      10.215.173.1          192.168.0.1           TCP      60     45740 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517561339 TSecr=0 WS=512
+
+Frame 49: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45740, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     50 12.033613      192.168.0.1           10.215.173.1          TCP      40     7060 → 45740 [RST, ACK] Seq=1 Ack=4123393781 Win=127 Len=0
+
+Frame 50: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45740, Seq: 1, Ack: 4123393781, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     51 12.047342      10.215.173.1          192.168.0.1           TCP      60     [TCP Port numbers reused] 45740 → 7060 [SYN] Seq=0 Win=65535 Len=0 MSS=9960 SACK_PERM TSval=1517561358 TSecr=0 WS=512
+
+Frame 51: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 10.215.173.1, Dst: 192.168.0.1
+Transmission Control Protocol, Src Port: 45740, Dst Port: 7060, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     52 12.048648      192.168.0.1           10.215.173.1          TCP      40     7060 → 45740 [RST, ACK] Seq=1 Ack=4123393781 Win=127 Len=0
+
+Frame 52: Packet, 40 bytes on wire (320 bits), 40 bytes captured (320 bits)
+Raw packet data
+Internet Protocol Version 4, Src: 192.168.0.1, Dst: 10.215.173.1
+Transmission Control Protocol, Src Port: 7060, Dst Port: 45740, Seq: 1, Ack: 4123393781, Len: 0

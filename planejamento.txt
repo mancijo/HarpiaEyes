@@ -1,0 +1,31 @@
+"Um drone que voa sozinho e faça varreduras em uma área sozinho"
+Fará varreduras em busca de invasores (pessoas ou animais).
+
+Vigiar região 
+(detectar pessoas e animais)
+(notificar o controlador)
+(transmitir a detecção)
+(voo automatico)
+(evitar obstaculos)
+
+- Levantar se a IA vai habitar no hardware do drone ou do controlador
+- 
+
+Drone L600 promax
+
+
+Software de código aberto para controle do drone
+
+To do:
+- Identificar a comunicação do drone
+
+50000 - Comando de voo UDP
+760 - Stream de video TCP
+40000 - Telemetria UDP
+554 - Video preview RTSP
+
+8060 (TCP): Handshake inicial e controle de parâmetros.
+7060 (TCP): Stream de vídeo + Telemetria injetada.
+50000 (UDP): Comandos de voo em tempo real (Roll, Pitch, Yaw, Throttle).
+	
+-- Utilizar app no android e reealizar a pesquisa
